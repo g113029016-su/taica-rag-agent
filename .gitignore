@@ -1,0 +1,26 @@
+# Python 虛擬環境 (最重要的部分，絕對不能上傳)
+venv/
+.venv/
+env/
+bin/
+lib/
+share/
+pyvenv.cfg
+
+# Python 編譯快取
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Streamlit 配置與快取
+.streamlit/
+static/
+
+# 作業測試過程產生的 PDF 暫存檔
+temp.pdf
+
+# 本地向量資料庫 (可選擇不透過 Git 管理，改在 Streamlit 重新建置)
+chroma_db/
+
+# 作業環境設定
+.env
