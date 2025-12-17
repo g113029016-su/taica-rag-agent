@@ -3,7 +3,7 @@
 本專案為 **Taica AIGC 課程** 之深度學習專題實作。透過 **檢索增強生成 (Retrieval-Augmented Generation, RAG)** 技術，結合向量資料庫與大型語言模型 (LLM)，建立一個能精準回答特定 PDF 文件內容的智慧 Agent。
 
 ## 🚀 成果連結
-* **Streamlit App:** http://140.120.53.203:8501
+* **Streamlit App:** https://taica-rag-agent-kul5pnvvdsp8ojmht46nnj.streamlit.app/
 * **GitHub Repo:** https://github.com/g113029016-su/taica-rag-agent.git
 
 ## 📝 專案摘要 (Abstract)
